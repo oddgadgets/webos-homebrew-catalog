@@ -15,14 +15,14 @@
       "manifest": {
         "id": "com.spinoff.lumahome",
         "title": "Luma Home",
-        "version": "0.7.16",
+        "version": "0.7.17",
         "type": "web",
         "iconUri": "https://raw.githubusercontent.com/vibribbonee/luma-home-webos/main/src/com.spinoff.lumahome/icon.png",
         "sourceUrl": "https://github.com/vibribbonee/luma-home-webos",
         "rootRequired": true,
-        "ipkUrl": "https://github.com/vibribbonee/luma-home-webos/releases/download/v0.7.16/com.spinoff.lumahome_0.7.16_all.ipk",
+        "ipkUrl": "https://github.com/vibribbonee/luma-home-webos/releases/download/v0.7.17/com.spinoff.lumahome_0.7.17_all.ipk",
         "ipkHash": {
-          "sha256": "1fe4398246b3f6e153fba54465de06318006b131d50dc48814f84d49754d565a"
+          "sha256": "e0c06bddd998b23d7ac244505f192ef7d0c5eae6635f9d412dcb06e0c34adeff"
         },
         "appDescription": "Home screen for your apps and HDMI inputs, with room controls."
       }
@@ -36,14 +36,14 @@
       "manifest": {
         "id": "com.spinoff.lumahome.overlay",
         "title": "Luma Camera Overlay",
-        "version": "0.7.16",
+        "version": "0.7.17",
         "type": "web",
         "iconUri": "https://raw.githubusercontent.com/vibribbonee/luma-home-webos/main/src/com.spinoff.lumahome.overlay/icon.png",
         "sourceUrl": "https://github.com/vibribbonee/luma-home-webos",
         "rootRequired": true,
-        "ipkUrl": "https://github.com/vibribbonee/luma-home-webos/releases/download/v0.7.16/com.spinoff.lumahome.overlay_0.7.16_all.ipk",
+        "ipkUrl": "https://github.com/vibribbonee/luma-home-webos/releases/download/v0.7.17/com.spinoff.lumahome.overlay_0.7.17_all.ipk",
         "ipkHash": {
-          "sha256": "8b4702afbbb7e6f02756bda11fddae4536914bad09976acd5f037d01f4c28607"
+          "sha256": "b6367ee49e4ebd0d6af68ca4847c0894d78cd9735342c9648cff1d13f0b6aad3"
         },
         "appDescription": "Camera, quick panel and notification pop-ups for Luma Home."
       }
