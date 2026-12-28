@@ -9,18 +9,18 @@
     {
       "id": "com.spinoff.lumahome",
       "title": "Luma Home",
-      "iconUri": "https://raw.githubusercontent.com/vibribbonee/luma-home-webos/main/src/com.spinoff.lumahome/icon.png",
+      "iconUri": "https://raw.githubusercontent.com/oddgadgets/luma-home-webos/main/src/com.spinoff.lumahome/icon.png",
       "shortDescription": "Home screen for your apps and HDMI inputs, with room controls.",
-      "fullDescriptionUrl": "https://raw.githubusercontent.com/vibribbonee/webos-homebrew-catalog/main/apps/com.spinoff.lumahome/full_description.html",
+      "fullDescriptionUrl": "https://raw.githubusercontent.com/oddgadgets/webos-homebrew-catalog/main/apps/com.spinoff.lumahome/full_description.html",
       "manifest": {
         "id": "com.spinoff.lumahome",
         "title": "Luma Home",
         "version": "0.7.18",
         "type": "web",
-        "iconUri": "https://raw.githubusercontent.com/vibribbonee/luma-home-webos/main/src/com.spinoff.lumahome/icon.png",
-        "sourceUrl": "https://github.com/vibribbonee/luma-home-webos",
+        "iconUri": "https://raw.githubusercontent.com/oddgadgets/luma-home-webos/main/src/com.spinoff.lumahome/icon.png",
+        "sourceUrl": "https://github.com/oddgadgets/luma-home-webos",
         "rootRequired": true,
-        "ipkUrl": "https://github.com/vibribbonee/luma-home-webos/releases/download/v0.7.18/com.spinoff.lumahome_0.7.18_all.ipk",
+        "ipkUrl": "https://github.com/oddgadgets/luma-home-webos/releases/download/v0.7.18/com.spinoff.lumahome_0.7.18_all.ipk",
         "ipkHash": {
           "sha256": "546d11d2917ba7870212067a6c338766edaf93482548b1b1815dcee7c470c0bb"
         },
@@ -30,18 +30,18 @@
     {
       "id": "com.spinoff.lumahome.overlay",
       "title": "Luma Camera Overlay",
-      "iconUri": "https://raw.githubusercontent.com/vibribbonee/luma-home-webos/main/src/com.spinoff.lumahome.overlay/icon.png",
+      "iconUri": "https://raw.githubusercontent.com/oddgadgets/luma-home-webos/main/src/com.spinoff.lumahome.overlay/icon.png",
       "shortDescription": "Camera, quick panel and notification pop-ups for Luma Home.",
-      "fullDescriptionUrl": "https://raw.githubusercontent.com/vibribbonee/webos-homebrew-catalog/main/apps/com.spinoff.lumahome.overlay/full_description.html",
+      "fullDescriptionUrl": "https://raw.githubusercontent.com/oddgadgets/webos-homebrew-catalog/main/apps/com.spinoff.lumahome.overlay/full_description.html",
       "manifest": {
         "id": "com.spinoff.lumahome.overlay",
         "title": "Luma Camera Overlay",
         "version": "0.7.18",
         "type": "web",
-        "iconUri": "https://raw.githubusercontent.com/vibribbonee/luma-home-webos/main/src/com.spinoff.lumahome.overlay/icon.png",
-        "sourceUrl": "https://github.com/vibribbonee/luma-home-webos",
+        "iconUri": "https://raw.githubusercontent.com/oddgadgets/luma-home-webos/main/src/com.spinoff.lumahome.overlay/icon.png",
+        "sourceUrl": "https://github.com/oddgadgets/luma-home-webos",
         "rootRequired": true,
-        "ipkUrl": "https://github.com/vibribbonee/luma-home-webos/releases/download/v0.7.18/com.spinoff.lumahome.overlay_0.7.18_all.ipk",
+        "ipkUrl": "https://github.com/oddgadgets/luma-home-webos/releases/download/v0.7.18/com.spinoff.lumahome.overlay_0.7.18_all.ipk",
         "ipkHash": {
           "sha256": "9325e3ced7fddd47f54e797a0158c99b85bb83a3b06799e927e1d5017f14cc1c"
         },
@@ -51,18 +51,18 @@
     {
       "id": "com.webosbrew.panelcomfort",
       "title": "PanelComfort",
-      "iconUri": "https://raw.githubusercontent.com/vibribbonee/panelcomfort-webos/main/src/com.webosbrew.panelcomfort/icon.png",
+      "iconUri": "https://raw.githubusercontent.com/oddgadgets/panelcomfort-webos/main/src/com.webosbrew.panelcomfort/icon.png",
       "shortDescription": "Dims the screen in the evening and brightens it in the morning.",
-      "fullDescriptionUrl": "https://raw.githubusercontent.com/vibribbonee/webos-homebrew-catalog/main/apps/com.webosbrew.panelcomfort/full_description.html",
+      "fullDescriptionUrl": "https://raw.githubusercontent.com/oddgadgets/webos-homebrew-catalog/main/apps/com.webosbrew.panelcomfort/full_description.html",
       "manifest": {
         "id": "com.webosbrew.panelcomfort",
         "title": "PanelComfort",
         "version": "0.4.5",
         "type": "web",
-        "iconUri": "https://raw.githubusercontent.com/vibribbonee/panelcomfort-webos/main/src/com.webosbrew.panelcomfort/icon.png",
-        "sourceUrl": "https://github.com/vibribbonee/panelcomfort-webos",
+        "iconUri": "https://raw.githubusercontent.com/oddgadgets/panelcomfort-webos/main/src/com.webosbrew.panelcomfort/icon.png",
+        "sourceUrl": "https://github.com/oddgadgets/panelcomfort-webos",
         "rootRequired": true,
-        "ipkUrl": "https://github.com/vibribbonee/panelcomfort-webos/releases/download/v1.23.1/com.webosbrew.panelcomfort_0.4.5_all.ipk",
+        "ipkUrl": "https://github.com/oddgadgets/panelcomfort-webos/releases/download/v1.23.1/com.webosbrew.panelcomfort_0.4.5_all.ipk",
         "ipkHash": {
           "sha256": "e3a3a19cfe5cc98f97db12f2369033ba4100ad2ef34b1b1fd24f9cbbd98c329e"
         },
@@ -72,18 +72,18 @@
     {
       "id": "org.webosbrew.arcguard",
       "title": "ARC Guard",
-      "iconUri": "https://raw.githubusercontent.com/vibribbonee/arcguard/main/app/icon.png",
+      "iconUri": "https://raw.githubusercontent.com/oddgadgets/arcguard/main/app/icon.png",
       "shortDescription": "Switches Sound Out back to HDMI ARC/eARC when the TV changes it.",
-      "fullDescriptionUrl": "https://raw.githubusercontent.com/vibribbonee/webos-homebrew-catalog/main/apps/org.webosbrew.arcguard/full_description.html",
+      "fullDescriptionUrl": "https://raw.githubusercontent.com/oddgadgets/webos-homebrew-catalog/main/apps/org.webosbrew.arcguard/full_description.html",
       "manifest": {
         "id": "org.webosbrew.arcguard",
         "title": "ARC Guard",
         "version": "1.1.4",
         "type": "web",
-        "iconUri": "https://raw.githubusercontent.com/vibribbonee/arcguard/main/app/icon.png",
-        "sourceUrl": "https://github.com/vibribbonee/arcguard",
+        "iconUri": "https://raw.githubusercontent.com/oddgadgets/arcguard/main/app/icon.png",
+        "sourceUrl": "https://github.com/oddgadgets/arcguard",
         "rootRequired": true,
-        "ipkUrl": "https://github.com/vibribbonee/arcguard/releases/download/v1.1.4/ARCGuard_1.1.4.ipk",
+        "ipkUrl": "https://github.com/oddgadgets/arcguard/releases/download/v1.1.4/ARCGuard_1.1.4.ipk",
         "ipkHash": {
           "sha256": "fadb840d5b925be9b1739ff7ed4f0ab77dd19444828780a9e3015eb1a2b74436"
         },

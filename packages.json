@@ -3,7 +3,7 @@
     {
       "id": "com.spinoff.lumahome",
       "title": "Luma Home",
-      "repository": "vibribbonee/luma-home-webos",
+      "repository": "oddgadgets/luma-home-webos",
       "icon": "src/com.spinoff.lumahome/icon.png",
       "description": "Home screen for your apps and HDMI inputs, with room controls.",
       "prerelease": true,
@@ -21,7 +21,7 @@
     {
       "id": "com.spinoff.lumahome.overlay",
       "title": "Luma Camera Overlay",
-      "repository": "vibribbonee/luma-home-webos",
+      "repository": "oddgadgets/luma-home-webos",
       "icon": "src/com.spinoff.lumahome.overlay/icon.png",
       "description": "Camera, quick panel and notification pop-ups for Luma Home.",
       "prerelease": true,
@@ -35,7 +35,7 @@
     {
       "id": "com.webosbrew.panelcomfort",
       "title": "PanelComfort",
-      "repository": "vibribbonee/panelcomfort-webos",
+      "repository": "oddgadgets/panelcomfort-webos",
       "icon": "src/com.webosbrew.panelcomfort/icon.png",
       "description": "Dims the screen in the evening and brightens it in the morning.",
       "details": [
@@ -52,7 +52,7 @@
     {
       "id": "org.webosbrew.arcguard",
       "title": "ARC Guard",
-      "repository": "vibribbonee/arcguard",
+      "repository": "oddgadgets/arcguard",
       "icon": "app/icon.png",
       "asset": "ARCGuard_(?P<version>[0-9][0-9.]*)\\.ipk",
       "description": "Switches Sound Out back to HDMI ARC/eARC when the TV changes it.",

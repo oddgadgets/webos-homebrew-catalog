@@ -22,7 +22,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 API = "https://api.github.com/repos/{repository}/releases?per_page=50"
 RAW = "https://raw.githubusercontent.com/{repository}/main/{path}"
-CATALOG = "vibribbonee/webos-homebrew-catalog"
+CATALOG = "oddgadgets/webos-homebrew-catalog"
 
 
 def description_page(package):

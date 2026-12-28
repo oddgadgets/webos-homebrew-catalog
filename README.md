@@ -2,16 +2,16 @@
 
 Homebrew Channel repository for these rooted LG webOS apps:
 
-- [Luma Home](https://github.com/vibribbonee/luma-home-webos) and Luma Camera Overlay
-- [PanelComfort](https://github.com/vibribbonee/panelcomfort-webos)
-- [ARC Guard](https://github.com/vibribbonee/arcguard)
+- [Luma Home](https://github.com/oddgadgets/luma-home-webos) and Luma Camera Overlay
+- [PanelComfort](https://github.com/oddgadgets/panelcomfort-webos)
+- [ARC Guard](https://github.com/oddgadgets/arcguard)
 
 ## Add it to your TV
 
 Open **Homebrew Channel → Settings → Add repository** and enter:
 
 ```
-https://raw.githubusercontent.com/vibribbonee/webos-homebrew-catalog/main/repo.json
+https://raw.githubusercontent.com/oddgadgets/webos-homebrew-catalog/main/repo.json
 ```
 
 Homebrew Channel then offers updates whenever a new version is published.
