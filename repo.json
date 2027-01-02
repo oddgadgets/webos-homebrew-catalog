@@ -15,14 +15,14 @@
       "manifest": {
         "id": "com.spinoff.lumahome",
         "title": "Luma Home",
-        "version": "0.7.19",
+        "version": "0.7.20",
         "type": "web",
         "iconUri": "https://raw.githubusercontent.com/oddgadgets/luma-home-webos/main/src/com.spinoff.lumahome/icon.png",
         "sourceUrl": "https://github.com/oddgadgets/luma-home-webos",
         "rootRequired": true,
-        "ipkUrl": "https://github.com/oddgadgets/luma-home-webos/releases/download/v0.7.19/com.spinoff.lumahome_0.7.19_all.ipk",
+        "ipkUrl": "https://github.com/oddgadgets/luma-home-webos/releases/download/v0.7.20/com.spinoff.lumahome_0.7.20_all.ipk",
         "ipkHash": {
-          "sha256": "dab41908db183da93c2301e55866dc0182f0663c7613e33471629b5d7bb3381e"
+          "sha256": "4431f3573d8f4f366c53195ec3dbdec954528f0a71201271e110995bab02a1af"
         },
         "appDescription": "Home screen for your apps and HDMI inputs, with room controls."
       }
@@ -36,14 +36,14 @@
       "manifest": {
         "id": "com.spinoff.lumahome.overlay",
         "title": "Luma Camera Overlay",
-        "version": "0.7.19",
+        "version": "0.7.20",
         "type": "web",
         "iconUri": "https://raw.githubusercontent.com/oddgadgets/luma-home-webos/main/src/com.spinoff.lumahome.overlay/icon.png",
         "sourceUrl": "https://github.com/oddgadgets/luma-home-webos",
         "rootRequired": true,
-        "ipkUrl": "https://github.com/oddgadgets/luma-home-webos/releases/download/v0.7.19/com.spinoff.lumahome.overlay_0.7.19_all.ipk",
+        "ipkUrl": "https://github.com/oddgadgets/luma-home-webos/releases/download/v0.7.20/com.spinoff.lumahome.overlay_0.7.20_all.ipk",
         "ipkHash": {
-          "sha256": "b90260c1849a7bd28082c705087a44e0b8f701f75ade5ebe07746b367560cb78"
+          "sha256": "140593138b60bbd658850b4eef67352ff7b13419dacc71e603f3e224a29987dd"
         },
         "appDescription": "Camera, quick panel and notification pop-ups for Luma Home."
       }
