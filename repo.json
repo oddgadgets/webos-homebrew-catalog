@@ -15,14 +15,14 @@
       "manifest": {
         "id": "com.spinoff.lumahome",
         "title": "Luma Home",
-        "version": "0.7.21",
+        "version": "0.7.24",
         "type": "web",
         "iconUri": "https://raw.githubusercontent.com/oddgadgets/luma-home-webos/main/src/com.spinoff.lumahome/icon.png",
         "sourceUrl": "https://github.com/oddgadgets/luma-home-webos",
         "rootRequired": true,
-        "ipkUrl": "https://github.com/oddgadgets/luma-home-webos/releases/download/v0.7.21/com.spinoff.lumahome_0.7.21_all.ipk",
+        "ipkUrl": "https://github.com/oddgadgets/luma-home-webos/releases/download/v0.7.24/com.spinoff.lumahome_0.7.24_all.ipk",
         "ipkHash": {
-          "sha256": "219c35f60fdae2f10a3a6d765e2864842ebbd28217228ce3e8aaf1dde4dd8b48"
+          "sha256": "bd195ad8d8eefff72080819639f95a19a0209d78f1862ddf2cfb44a537897844"
         },
         "appDescription": "Home screen for your apps and HDMI inputs, with room controls."
       }
@@ -36,14 +36,14 @@
       "manifest": {
         "id": "com.spinoff.lumahome.overlay",
         "title": "Luma Camera Overlay",
-        "version": "0.7.21",
+        "version": "0.7.24",
         "type": "web",
         "iconUri": "https://raw.githubusercontent.com/oddgadgets/luma-home-webos/main/src/com.spinoff.lumahome.overlay/icon.png",
         "sourceUrl": "https://github.com/oddgadgets/luma-home-webos",
         "rootRequired": true,
-        "ipkUrl": "https://github.com/oddgadgets/luma-home-webos/releases/download/v0.7.21/com.spinoff.lumahome.overlay_0.7.21_all.ipk",
+        "ipkUrl": "https://github.com/oddgadgets/luma-home-webos/releases/download/v0.7.24/com.spinoff.lumahome.overlay_0.7.24_all.ipk",
         "ipkHash": {
-          "sha256": "7cba369a2a9193d76d54b713cddc97702e137fe94ff6e499564eee0e0a1e89ce"
+          "sha256": "e8c35d35a9e9842379f15ccd200b9df99ffa697fa28c71eb3b63f8eb535e88da"
         },
         "appDescription": "Camera, quick panel and notification pop-ups for Luma Home."
       }
@@ -57,14 +57,14 @@
       "manifest": {
         "id": "com.webosbrew.panelcomfort",
         "title": "PanelComfort",
-        "version": "0.4.7",
+        "version": "0.4.9",
         "type": "web",
         "iconUri": "https://raw.githubusercontent.com/oddgadgets/panelcomfort-webos/main/src/com.webosbrew.panelcomfort/icon.png",
         "sourceUrl": "https://github.com/oddgadgets/panelcomfort-webos",
         "rootRequired": true,
-        "ipkUrl": "https://github.com/oddgadgets/panelcomfort-webos/releases/download/v1.24.0/com.webosbrew.panelcomfort_0.4.7_all.ipk",
+        "ipkUrl": "https://github.com/oddgadgets/panelcomfort-webos/releases/download/v1.24.2/com.webosbrew.panelcomfort_0.4.9_all.ipk",
         "ipkHash": {
-          "sha256": "8748d0033f34b38b5f7aac3db0d75939d0311fe777edaa7d66011b93e6226c6e"
+          "sha256": "53c44baf244fc513176ee9b0a353655c3a3e387948b03d4c6d416d724373481a"
         },
         "appDescription": "Dims the screen in the evening and brightens it in the morning."
       }
