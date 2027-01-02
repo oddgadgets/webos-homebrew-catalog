@@ -57,14 +57,14 @@
       "manifest": {
         "id": "com.webosbrew.panelcomfort",
         "title": "PanelComfort",
-        "version": "0.4.6",
+        "version": "0.4.7",
         "type": "web",
         "iconUri": "https://raw.githubusercontent.com/oddgadgets/panelcomfort-webos/main/src/com.webosbrew.panelcomfort/icon.png",
         "sourceUrl": "https://github.com/oddgadgets/panelcomfort-webos",
         "rootRequired": true,
-        "ipkUrl": "https://github.com/oddgadgets/panelcomfort-webos/releases/download/v1.23.3/com.webosbrew.panelcomfort_0.4.6_all.ipk",
+        "ipkUrl": "https://github.com/oddgadgets/panelcomfort-webos/releases/download/v1.24.0/com.webosbrew.panelcomfort_0.4.7_all.ipk",
         "ipkHash": {
-          "sha256": "ee3a45bd8a52e292d430b44d00696a7006ed235e7888cf6944285e3d17638d7f"
+          "sha256": "8748d0033f34b38b5f7aac3db0d75939d0311fe777edaa7d66011b93e6226c6e"
         },
         "appDescription": "Dims the screen in the evening and brightens it in the morning."
       }
